@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed M. Elsayed — Pure Mathematics &amp; Theoretical Physics</title>
+  <meta name="description" content="Academic research portfolio of Mohamed Mahmoud Mohamed Elsayed (Muhammad M. El-Sayed): pure mathematics manuscripts, formal verification in Lean 4, peer-reviewed publications, and scientific computing." />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div>
+        <p class="eyebrow">Academic &amp; Research Portfolio</p>
+        <h1>Mohamed Mahmoud Mohamed Elsayed</h1>
+        <p class="subtitle">Also publishing as <em>Muhammad M. El-Sayed</em> &middot; Asyut STEM School, Egypt (Class of 2027)</p>
+        <p class="bio">
+          Independent pure mathematics and scientific computing researcher focusing on
+          <strong>non-normal operator asymptotics</strong>, <strong>algebraic number theory</strong>,
+          <strong>Pad&eacute; rational inequalities</strong>, <strong>elliptic-curve polynomial duality</strong>,
+          and <strong>formally verified scientific discovery (Lean 4)</strong>.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="files/01_El-Sayed_Pure_Mathematics_Research_Abstract.pdf" target="_blank">1-Page Math Abstract (PDF)</a>
+          <a class="btn btn-secondary" href="files/09_El-Sayed_Academic_Research_CV.pdf" target="_blank">Academic CV (PDF)</a>
+          <a class="btn btn-ghost" href="https://github.com/MohAI1922" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://orcid.org/0009-0007-6858-7388" target="_blank" rel="noopener">ORCID</a>
+          <a class="btn btn-ghost" href="mailto:Mohamelsayed02@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky-nav" aria-label="Section navigation">
+    <div class="container nav-links">
+      <a href="#math-papers">Pure Math Manuscripts (4)</a>
+      <a href="#publications">Q1 Publications (2)</a>
+      <a href="#systems">Systems &amp; Honors</a>
+      <a href="#leadership">Leadership &amp; Coursework</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- SECTION 1: 4 SOLE-AUTHOR PURE MATH MANUSCRIPTS -->
+    <section id="math-papers" class="section">
+      <div class="section-head">
+        <h2>Sole-Author Pure Mathematics Manuscripts</h2>
+        <span class="section-note">4 Self-Contained AMS Papers &middot; Reproducible Python Suites</span>
+      </div>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="tag">Operator Theory &amp; Pseudospectra</span>
+          <span class="meta">16 pp. &middot; Submitted Nov 2026</span>
+        </div>
+        <h3>Sharp Asymptotic Peak Transient Growth for Structured Non-Normal Matrix Families</h3>
+        <p>
+          For unital Banach-algebra operators obeying the solvable Lie commutation relation $[D, N] = \delta N$,
+          proves the coordinate-free semigroup factorization
+          $\exp(t(D+cN)) = \exp(tD)\exp\!\big(\frac{c}{\delta}(1-e^{-\delta t})N\big)$.
+          Specializing to bidiagonal families yields a Frobenius&ndash;row sandwich tight to $&lt;0.79\%$ ($c/\delta \ge 8$),
+          an exact two-term Hankel&ndash;Bessel peak growth law
+          $M(A) = \frac{\delta}{e(4\pi)^{1/4}}\!\left(\frac{c}{\delta}\right)^{-5/4} e^{c/\delta}\!\left(1 + \frac{9}{32}\frac{\delta}{c} + O((\delta/c)^2)\right)$,
+          Duhamel perturbation stability of the universal exponent $p = 5/4$, and an explicit Kreiss-constant link.
+          Verified by 23 automated Python unit tests and reviewed in full with Assoc. Prof. Samer Ezz-Eldien (New Valley University).
+        </p>
+        <div class="card-links">
+          <a href="files/05_El-Sayed_Non_Normal_Matrix_Transient_Growth.pdf" target="_blank">Read Full Manuscript (PDF)</a>
+          <a href="https://github.com/MohAI1922/Sharp-Peak-Growth-in-Non-Normal-Bidiagonal-Matrices" target="_blank" rel="noopener">Verification Code on GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="tag">Algebraic Number Theory</span>
+          <span class="meta">6 pp. &middot; Submitted to <em>The American Mathematical Monthly</em>, Dec 2026</span>
+        </div>
+        <h3>Why Six Is the Ceiling: Rational Roots in Generalized Bombelli&ndash;Vi&egrave;te Equations</h3>
+        <p>
+          Generalizing Bombelli's 1572 cubic denesting inside the strict <em>casus irreducibilis</em>
+          ($c \in \mathbb{Q}_{&gt;0},\, a \in \mathbb{Q},\, a^2 &lt; c^n$) to arbitrary degree $n \ge 1$ gives the homogeneous
+          Vi&egrave;te&ndash;Dickson equation $V_n(x; c) = 2a$. Coupling a self-contained Circle-Chord Quadratic with
+          Lehmer&ndash;Niven's degree theorem $[\mathbb{Q}(\cos(2\pi k/m)):\mathbb{Q}] = \varphi(m)/2 \le 2$ rules out
+          5-fold/10-fold and mixed $90^\circ/60^\circ$ symmetries, proving the uniform exact ceiling
+          $M(n) = \max(\gcd(n,4), \gcd(n,6)) \le 6$, with explicit integer hitting families for every $n \ge 1$ and a pure
+          $\sqrt{5}$ square-root formula for the remaining four roots of any denested Bombelli quintic.
+        </p>
+        <div class="card-links">
+          <a href="files/04_El-Sayed_Why_Six_Is_the_Ceiling_Bombelli_Viete.pdf" target="_blank">Read Full Manuscript (PDF)</a>
+          <a href="https://github.com/MohAI1922/bombelli-viete-rational-roots" target="_blank" rel="noopener">Verification Code on GitHub</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="tag">Classical Analysis &amp; Inequalities</span>
+          <span class="meta">5 pp. &middot; Submitted to <em>The Mathematical Gazette</em>, Dec 2026</span>
+        </div>
+        <h3>Closing Vi&egrave;te's Product: Sharp Rational Bounds for $\frac{\sin t}{t}$ and $\pi$ Without Calculus</h3>
+        <p>
+          Establishes an elementary Vi&egrave;te Telescoping Principle: any global bound
+          $L_k(\cos t) &lt; \frac{\sin t}{t} &lt; U_k(\cos t)$ on all of $(0, \pi)$ follows algebraically from the sign of the
+          single-step defect $D_F(c) = cF(c) - F(2c^2 - 1)$ on $(0, 1)$. Combining Pad&eacute; matching in $u = 1 - \cos t$
+          with an explicit $(1 + \cos t)$ zero factor at $t = \pi$ constructs a four-level two-sided rational ladder
+          ($O(t^4)$ to $O(t^{10})$) whose eight proofs collapse to one-line positive-coefficient factorizations.
+          On Vi&egrave;te's 1593 formula for $\pi$, Level 3 upgrades 5 nested square roots from 3 to <strong>19 guaranteed digits</strong>,
+          and 10 square roots from 6 to <strong>34 guaranteed digits</strong> (50-digit verified).
+        </p>
+        <div class="card-links">
+          <a href="files/03_El-Sayed_Closing_Viete_Product_Rational_Bounds.pdf" target="_blank">Read Full Manuscript (PDF)</a>
+          <a href="https://github.com/MohAI1922/viete-product-rational-closures" target="_blank" rel="noopener">Verification Code on GitHub</a>
+        </div>
+      </article>
+
+      <article class="card featured-card">
+        <div class="card-top">
+          <span class="tag">Elliptic Curves &amp; Real Algebraic Geometry</span>
+          <span class="meta">5 pp. &middot; Submitted to <em>The College Mathematics Journal</em>, Dec 2026</span>
+        </div>
+        <h3>When a Quartic's Turning Points Solve Ferrari's Resolvent</h3>
+        <p>
+          Classifies all depressed quartics $f(x) = x^4 + px^2 + qx + r$ whose calculus turning-point cubic
+          $C_1(x) = \frac{1}{4}f'(x)$ coincides up to shift and scale with Ferrari's 1545 algebraic resolvent $R_f(z)$.
+          Proves exact parameterization by points $(u, y)$ on the elliptic curve $E: y^2 = 81 - 27u^2 - 3u^3$ ($u = 8p/\lambda^2$),
+          exact discriminant lock $\Delta(f) = \frac{\lambda^6}{256}\Delta(f')$, turning-point quadratic factorization, and a sharp
+          4-vs-0 real-root dichotomy across the two disconnected real components of $E(\mathbb{R})$ when $\Delta(f') &gt; 0$.
+        </p>
+        <figure class="figure-box">
+          <img src="files/07_Rice_The_Box_Elliptic_Curve_ER.png" alt="Elliptic curve E(R): y^2 = 81 - 27u^2 - 3u^3 separating 4 distinct real roots on E_inf from 0 real roots on the upper-left arc of E_oval" loading="lazy" />
+          <figcaption>
+            Real locus of $E(\mathbb{R}): y^2 = 81 - 27u^2 - 3u^3$ separating 4-real-root quartics ($E_\infty,\, u &lt; -3$)
+            from 0-real-root, 3-turning-point quartics (upper-left red arc of $E_{\mathrm{oval}}$).
+          </figcaption>
+        </figure>
+        <div class="card-links">
+          <a href="files/02_El-Sayed_Ferrari_Derivative_Self_Dual_Quartics.pdf" target="_blank">Read Full Manuscript (PDF)</a>
+          <a href="https://github.com/MohAI1922/ferrari-derivative-elliptic-duality" target="_blank" rel="noopener">Verification Code on GitHub</a>
+        </div>
+      </article>
+
+      <div class="exploratory-note">
+        <strong>Exploratory / Unreviewed Notes:</strong> <em>Finite-Horizon Difference Algebras &amp; Discrete Fading-Memory Operators</em>
+        (self-directed 3-book exploratory monograph with 7 Python verification suites investigating finite-horizon $(M, A)$ closure,
+        scale&ndash;time wave locking, and one-step de-hysteresis). Clearly distinguished from submitted/reviewed manuscripts above.
+      </div>
+    </section>
+
+    <!-- SECTION 2: PEER-REVIEWED Q1 PUBLICATIONS -->
+    <section id="publications" class="section">
+      <div class="section-head">
+        <h2>Peer-Reviewed Q1 Journal Publications</h2>
+        <span class="section-note">Published 2026 &middot; Indexed on ORCID</span>
+      </div>
+      <div class="two-col">
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">Scientific Reports (Nature Portfolio, Q1)</span>
+            <span class="meta">2026</span>
+          </div>
+          <h3>Computational Density Functional Theory Modeling</h3>
+          <p>
+            Executed all quantum-chemical DFT geometry optimizations, electronic-structure calculations, and reactivity-descriptor
+            modeling using <strong>ORCA</strong> and <strong>Avogadro</strong> (mentored by Prof. Ahmed Farouk, Chemistry Dept., New Valley University).
+          </p>
+          <div class="card-links">
+            <a href="https://doi.org/10.1038/s41598-026-56678-0" target="_blank" rel="noopener">DOI: 10.1038/s41598-026-56678-0</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="tag">BMC Plant Biology (Springer Nature, Q1)</span>
+            <span class="meta">2026</span>
+          </div>
+          <h3>Multivariate &amp; Statistical Modeling</h3>
+          <p>
+            Conducted all statistical and multivariate analyses: two-way ANOVA with Duncan's multiple range test ($p \le 0.05$)
+            in <strong>SPSS</strong>, plus standardized PCA, heatmap clustering, and correlation analysis in <strong>R</strong>.
+          </p>
+          <div class="card-links">
+            <a href="https://doi.org/10.1186/s12870-026-09333-9" target="_blank" rel="noopener">DOI: 10.1186/s12870-026-09333-9</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SCIENTIFIC COMPUTING & VERIFICATION SYSTEMS -->
+    <section id="systems" class="section">
+      <div class="section-head">
+        <h2>Scientific Computing, Formal Verification &amp; Major Honors</h2>
+        <span class="section-note">Global &amp; National Distinctions (2026)</span>
+      </div>
+      <div class="three-col">
+        <article class="card">
+          <div class="card-top"><span class="tag">NASA Global Nominee</span></div>
+          <h3>FieldWitness</h3>
+          <p>
+            Lead math &amp; algorithm architect of an offline bilingual (EN/AR) crop-rotation platform across 320 fields in Kansas &amp;
+            Central Ukraine fusing FAO-56 physics, 20&ndash;30 m Sentinel-2/HLS phenology, and Panel-OBDML causal inference with a
+            four-gate safety circuit breaker (Kansas 0/92 OFF, Ukraine ON), strict Dec 31, 2021 freeze, Split-CQR calibration,
+            $5.7 \times 10^{-6}$ mm-parity 3D soil twin, and 647 automated tests.
+          </p>
+          <div class="card-links">
+            <a href="files/06_El-Sayed_FieldWitness_NASA_IEEE_Paper.pdf" target="_blank">IEEE Paper (PDF)</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="tag">ISEF Egypt &middot; 3rd Place SOFT</span></div>
+          <h3>ASDS-OMEGA v2.0</h3>
+          <p>
+            Open-source Python package, CLI, and scientific workbench implementing Variational Equivariant Causal-Symbolic Discovery
+            (VECSD) for noisy ODE/PDE law discovery with Noetherian symmetry/invariant guardrails, active falsification,
+            online drift regeneration, and <strong>Lean 4</strong> theorem export (5-seed benchmarks vs. PySINDy v2.1).
+          </p>
+          <div class="card-links">
+            <a href="https://github.com/MohAI1922/ASDS-OMEGA-v2.0-Variational-Equivariant-Causal-Symbolic-Discovery-of-Governing-Differential-Equation" target="_blank" rel="noopener">Repository on GitHub</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-top"><span class="tag">Grade 12 Honors Capstone</span></div>
+          <h3>VeriMath (Lean 4 on Edge)</h3>
+          <p>
+            Offline neuro-symbolic math verifier on a passively cooled 8 GB Raspberry Pi 4 ($\le 15$ W, $\le 45.2\,^\circ\mathrm{C}$)
+            decoupling quantized Qwen 2.5 from a persistent <strong>Lean v4.36.0 / Mathlib4</strong> kernel via an AST faithfulness gate:
+            244 templates, 100% (50/50) unseen accuracy (10.7 ms cached / 1.01 s Pi), 100% (45/45) bound error rejection,
+            and 8/10 live counterexamples.
+          </p>
+          <div class="card-links">
+            <a href="https://github.com/MohAI1922/CAAPPP" target="_blank" rel="noopener">Repository on GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 4: LEADERSHIP, TEACHING & COURSEWORK -->
+    <section id="leadership" class="section">
+      <div class="section-head">
+        <h2>Academic Leadership, Independent Study &amp; Interests</h2>
+      </div>
+      <div class="two-col">
+        <article class="card">
+          <h3>Leadership &amp; Peer Teaching</h3>
+          <ul class="clean-list">
+            <li><strong>President, Student Union Scientific Committee</strong> (Elected School-Wide, Grades 10 &amp; 12): Directed school science clubs, ran a 140+ student STEM League, coordinated national inter-STEM math/physics contests (500+ students), led Research Club, and built Olympiad guides yielding Arab Math Olympiad nominees.</li>
+            <li><strong>Head of Academic Committee, Physics Club:</strong> Taught the entire Grade 10&ndash;11 honors physics syllabus after school with weekly quizzes for students transitioning from Arabic-medium schools.</li>
+            <li><strong>Grade 9 Statewide #1 (2024):</strong> 280/280 (100.0%) across Asyut Governorate.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>Independent University Coursework &amp; Pursuits</h3>
+          <ul class="clean-list">
+            <li><strong>Completed Textbooks &amp; Curricula:</strong> Hammack (<em>Book of Proof</em>), Spivak (<em>Calculus</em>), Thomas (<em>Calculus</em>), Strang (<em>Linear Algebra</em>), Zill (<em>Advanced Engineering Math</em>), Young &amp; Freedman (<em>University Physics</em>), Taylor (<em>Classical Mechanics</em>), Zumdahl (<em>Chemistry</em>), and first 2 OSSU CS modules.</li>
+            <li><strong>Technical Stack:</strong> Lean 4 / Mathlib4, Python (SymPy, NumPy, SciPy), TypeScript/React, Three.js, R, SPSS, ORCA (DFT), LaTeX, ARM64 Linux.</li>
+            <li><strong>Beyond STEM:</strong> Competitive Chess (<strong>1700 Elo</strong>), classical Arabic history &amp; poetry (<em>Siyar A'lam al-Nubala</em>, <em>Nuniyyat Ibn al-Qayyim</em>), Ibn Taymiyyah's empirical logic, Marcus Aurelius.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        Mohamed Mahmoud Mohamed Elsayed &middot; Asyut STEM School, Egypt (CEEB: 648029) &middot;
+        <a href="mailto:Mohamelsayed02@gmail.com">Mohamelsayed02@gmail.com</a> &middot;
+        <a href="https://orcid.org/0009-0007-6858-7388" target="_blank" rel="noopener">ORCID</a> &middot;
+        <a href="https://github.com/MohAI1922" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
